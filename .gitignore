@@ -1,0 +1,18 @@
+# Quartus generated databases and outputs
+/db/
+/incremental_db/
+/output_files/
+
+# Logs/reports (keep source project files)
+*.qws
+*.rpt
+*.summary
+
+# Backup/temp files
+*.bak
+*.tmp
+*.swp
+
+# OS/editor
+.DS_Store
+.vscode/

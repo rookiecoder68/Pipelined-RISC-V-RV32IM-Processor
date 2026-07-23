@@ -1,0 +1,419 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/shashwat/Downloads/t1c_riscv_cpu/simulation/modelsim
+vadder
+Z1 !s110 1759752841
+!i10b 1
+!s100 jXE67fZjiCj2W4l?`i:H?0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ilh@<1X<0KiO9^mb?mP6R=3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1759727404
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/adder.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/adder.v
+!i122 14
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1759752841.000000
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/adder.v|
+!i113 1
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work +incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components
+Z9 tCvgOpt 0
+valu
+R1
+!i10b 1
+!s100 UAB@TOE8RJh7bV_4^;GZC1
+R2
+IT]4EGN5lZVLJ97>I07kP^1
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu.v
+!i122 13
+L0 3 49
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu.v|
+!i113 1
+R7
+R8
+R9
+valu_decoder
+R1
+!i10b 1
+!s100 fTaN88cQg9NTFa>=VbH6^2
+R2
+I8M2>UW:jh:n6=MmEjLP1Q2
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu_decoder.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu_decoder.v
+!i122 12
+L0 4 35
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/alu_decoder.v|
+!i113 1
+R7
+R8
+R9
+vcontroller
+R1
+!i10b 1
+!s100 ^@LBJo4oYo19YY88eehj20
+R2
+Io9eV`a[9zhl;[zFVJT0AW1
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/controller.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/controller.v
+!i122 11
+L0 4 24
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/controller.v|
+!i113 1
+R7
+R8
+R9
+vdata_mem
+Z10 !s110 1759752840
+!i10b 1
+!s100 aG3X7J^AGM6^kThKME6:10
+R2
+I98QLQSo`I_3;Q8m8T2@I;3
+R3
+R0
+w1759731050
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/data_mem.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/data_mem.v
+!i122 3
+Z11 L0 4 26
+R5
+r1
+!s85 0
+31
+Z12 !s108 1759752840.000000
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/data_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code|/home/shashwat/Downloads/t1c_riscv_cpu/code/data_mem.v|
+!i113 1
+R7
+Z13 !s92 -vlog01compat -work work +incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code
+R9
+vdatapath
+R1
+!i10b 1
+!s100 Ie[i;gU7>[T5T?cD8^Hb`1
+R2
+Ik82N@[0:^E;ZRXDYSj[;k2
+R3
+R0
+w1759731718
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/datapath.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/datapath.v
+!i122 10
+L0 3 42
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/datapath.v|
+!i113 1
+R7
+R8
+R9
+vimm_extend
+R1
+!i10b 1
+!s100 F=?ihPfE6_cn?cd8>a=<_0
+R2
+IbA`cNd2TQB>7Jh3hzS48k1
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/imm_extend.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/imm_extend.v
+!i122 9
+L0 3 23
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/imm_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/imm_extend.v|
+!i113 1
+R7
+R8
+R9
+vinstr_mem
+R1
+!i10b 1
+!s100 _2]cbk6YNQ9ECcKm2oV;A0
+R2
+IP?nm7i>^1;^[A1JF4<;`=2
+R3
+R0
+w1759749286
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/instr_mem.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/instr_mem.v
+!i122 15
+L0 4 18
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/instr_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code|/home/shashwat/Downloads/t1c_riscv_cpu/code/instr_mem.v|
+!i113 1
+R7
+R13
+R9
+vmain_decoder
+R1
+!i10b 1
+!s100 3C674UeP4X?=`PFUOU98>3
+R2
+Il^Y@JV92IVFe1NBac7z8Z0
+R3
+R0
+w1759748815
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/main_decoder.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/main_decoder.v
+!i122 8
+L0 3 120
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/main_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/main_decoder.v|
+!i113 1
+R7
+R8
+R9
+vmux2
+R1
+!i10b 1
+!s100 O<Ld`3jD6QL?6PIEe_QAk1
+R2
+ImO:Ge2=9oD;9z6z6d?R<91
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux2.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux2.v
+!i122 7
+Z14 L0 4 9
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux2.v|
+!i113 1
+R7
+R8
+R9
+vmux4
+R1
+!i10b 1
+!s100 V4YdM>hK^I8CMb?cH8Cej3
+R2
+IYnmd=O=@l>lR0QIgXGNW02
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux4.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux4.v
+!i122 6
+R14
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux4.v|
+!i113 1
+R7
+R8
+R9
+vmux5
+R10
+!i10b 1
+!s100 S@=B2T`lHnjW`j74`_E?@1
+R2
+I0jT8?bZ=naV8J@m@CT@360
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux5.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux5.v
+!i122 0
+L0 1 13
+R5
+r1
+!s85 0
+31
+R12
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux5.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/mux5.v|
+!i113 1
+R7
+R8
+R9
+vreg_file
+R1
+!i10b 1
+!s100 z2]InGk0[gjzdlc7_WWYI1
+R2
+Ii1;>oVMZ@YYoQBgf>n[0i1
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/reg_file.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/reg_file.v
+!i122 5
+L0 8 27
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/reg_file.v|
+!i113 1
+R7
+R8
+R9
+vreset_ff
+R1
+!i10b 1
+!s100 c1I5T0L8]]ZK0dn2hg0_F0
+R2
+IHDVT90:A:>R6YaAg_Dh=V2
+R3
+R0
+R4
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/components/reset_ff.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/components/reset_ff.v
+!i122 4
+L0 4 12
+R5
+r1
+!s85 0
+31
+R12
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/components/reset_ff.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code/components|/home/shashwat/Downloads/t1c_riscv_cpu/code/components/reset_ff.v|
+!i113 1
+R7
+R8
+R9
+vriscv_cpu
+R10
+!i10b 1
+!s100 [>gGWL04[LnW>ZoULZYF@2
+R2
+I0RYg7SH>de[F4@K?H=>EU2
+R3
+R0
+w1759731296
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/riscv_cpu.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/riscv_cpu.v
+!i122 2
+R11
+R5
+r1
+!s85 0
+31
+R12
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code|/home/shashwat/Downloads/t1c_riscv_cpu/code/riscv_cpu.v|
+!i113 1
+R7
+R13
+R9
+vt1c_riscv_cpu
+R10
+!i10b 1
+!s100 UHV]LhFc>]bOPF@c9jQok3
+R2
+IfESDFh2b>XXK2ZYCFX?HV1
+R3
+R0
+w1759733468
+8/home/shashwat/Downloads/t1c_riscv_cpu/code/t1c_riscv_cpu.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/code/t1c_riscv_cpu.v
+!i122 1
+R11
+R5
+r1
+!s85 0
+31
+R12
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/code/t1c_riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/code|/home/shashwat/Downloads/t1c_riscv_cpu/code/t1c_riscv_cpu.v|
+!i113 1
+R7
+R13
+R9
+vtb
+R1
+!i10b 1
+!s100 K3nn^m9Dg:iYhCcNGYH5@2
+R2
+I`R3HCeS`;kl?jKc30o]c12
+R3
+R0
+w1759749268
+8/home/shashwat/Downloads/t1c_riscv_cpu/.test/tb.v
+F/home/shashwat/Downloads/t1c_riscv_cpu/.test/tb.v
+!i122 16
+L0 3 539
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/shashwat/Downloads/t1c_riscv_cpu/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/shashwat/Downloads/t1c_riscv_cpu/.test|/home/shashwat/Downloads/t1c_riscv_cpu/.test/tb.v|
+!i113 1
+R7
+!s92 -vlog01compat -work work +incdir+/home/shashwat/Downloads/t1c_riscv_cpu/.test
+R9
