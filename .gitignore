@@ -16,3 +16,13 @@
 # OS/editor
 .DS_Store
 .vscode/
+
+# Software Build Artifacts
+*.elf
+*.bin
+*.hex
+
+# Simulation & Verification Outputs
+*.vcd
+mysim
+*.out
