@@ -1,7 +1,7 @@
 
 // instr_mem.v - instruction memory
 
-module instr_mem #(parameter DATA_WIDTH = 32, ADDR_WIDTH = 32, MEM_SIZE = 2048) (
+module instr_mem #(parameter DATA_WIDTH = 32, ADDR_WIDTH = 32, MEM_SIZE = 16384) (
     input       [ADDR_WIDTH-1:0] instr_addr,
     output      [DATA_WIDTH-1:0] instr
 );
@@ -11,7 +11,7 @@ reg [DATA_WIDTH-1:0] instr_ram [0:MEM_SIZE-1];
 
 initial begin
     // Use the new, more comprehensive test file.
-   $readmemh("../code/rv32im_test.hex", instr_ram);
+   $readmemh("rv32im_test.hex", instr_ram);
 end
 
 // word-aligned memory access

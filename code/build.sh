@@ -8,7 +8,7 @@
 riscv64-unknown-elf-gcc -march=rv32i -mabi=ilp32 -nostdlib -ffreestanding -T link.ld boot.s main.c -o rv32i_test.elf
 
 # 2. Extract the raw binary machine code from the ELF
-riscv64-unknown-elf-objcopy -O binary rv32i_test.elf rv32i_test.bin
+riscv64-unknown-elf-objcopy -O binary --gap-fill=0 rv32i_test.elf rv32i_test.bin
 
 # 3. Convert the binary to a Verilog-friendly HEX file
 # 'hexdump' formats the raw binary into 32-bit hex words separated by newlines

@@ -15,7 +15,8 @@ Moving beyond hand-written assembly, this processor utilizes a professional soft
 * **Bare-Metal C Testing:** Algorithms (e.g., Bubble Sort) are written in C to heavily stress load-use hazards, forwarding paths, and branch resolutions.
 * **Custom Toolchain:** Utilizes the RISC-V GNU Compiler Toolchain (`riscv64-unknown-elf-gcc`).
 * **Hardware Abstraction:** Includes custom linker scripts (`link.ld`) and bootloader assembly (`boot.S`) to map instructions to ROM and variables to RAM.
-* **Automated Hex Generation:** Shell scripting (`build.sh`) automates the extraction of binary machine code from ELF files and formats it into Verilog-compatible `.hex` files.
+* **Automated Hex Generation:** Shell scripting (`build.sh`) automates the extraction of binary machine code from ELF files and formats them into Verilog-compatible `.hex` files.
+* **Vivado Xilinx Simulation:** The final design was also verified in Vivado Xilinx as part of the hardware validation flow.
 
 ## Project Structure
 * `code/`: Contains all Verilog RTL source files for the CPU, components, and memory.
@@ -26,12 +27,15 @@ Moving beyond hand-written assembly, this processor utilizes a professional soft
 * `build.sh`: Bash script to compile C code into hexadecimal instruction memory files.
 
 ## Simulation Instructions
-This project is verified using Icarus Verilog (`iverilog`).
+This project is verified through RTL simulation and Vivado Xilinx-based hardware checking.
 
-1. **Compile the Testbench:**
+1. **Run the RTL testbench:**
    ```bash
    iverilog -I ../code -o mysim tb_rv32im.v
-
-2. **Simulate**
-    ```bash
    vvp mysim
+
+2. **Vivado Xilinx schematic reference:**
+   Add the Vivado-generated schematic image in the repository docs section once the asset is available.
+
+## Vivado Schematic
+The Vivado Xilinx schematic should be placed here so the final report and repository documentation match the implemented hardware flow.

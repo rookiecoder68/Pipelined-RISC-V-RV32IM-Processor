@@ -5,7 +5,7 @@ module memory_cycle #(parameter WIDTH = 32) (
     input wire [4:0] Rd_M,
     input wire RegWrite_M,
     input wire [1:0] ResultSrc_M,
-    input wire MemWrite_M,
+    input wire MemWrite_M, MemRead_M,
     input wire [1:0] StoreSrc_M,
     input wire [2:0] funct3_M,
     input wire [WIDTH-1:0] ReadData,
@@ -21,12 +21,19 @@ wire [WIDTH-1:0] MemData;
 
 
 // instantiations
+
+// Shift the memory data right based on the address byte offset
+// For example, if address ends in 2'b01, shift right by 8 bits
+wire [31:0] aligned_data;
+assign aligned_data = ReadData >> {ALUResult_M[1:0], 3'b000}; 
+
+// Perform sign/zero extension on the correctly aligned data
 mux5 #(WIDTH) load_variationmux (
-    {{24{ReadData[7]}}, ReadData[7:0]},
-    {{16{ReadData[15]}}, ReadData[15:0]},
-    ReadData,
-    {24'b0, ReadData[7:0]},
-    {16'b0, ReadData[15:0]},
+    {{24{aligned_data[7]}}, aligned_data[7:0]},     // lb
+    {{16{aligned_data[15]}}, aligned_data[15:0]},   // lh
+    aligned_data,                                   // lw
+    {24'b0, aligned_data[7:0]},                     // lbu
+    {16'b0, aligned_data[15:0]},                    // lhu
     funct3_M, MemData
 );
 
