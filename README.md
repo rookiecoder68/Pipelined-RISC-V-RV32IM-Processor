@@ -34,8 +34,7 @@ This project is verified through RTL simulation and Vivado Xilinx-based hardware
    iverilog -I ../code -o mysim tb_rv32im.v
    vvp mysim
 
-2. **Vivado Xilinx schematic reference:**
-   Add the Vivado-generated schematic image in the repository docs section once the asset is available.
-
 ## Vivado Schematic
-The Vivado Xilinx schematic should be placed here so the final report and repository documentation match the implemented hardware flow.
+The Vivado Xilinx schematic used for validation is shown below.
+
+![Vivado Xilinx schematic](image.png)
